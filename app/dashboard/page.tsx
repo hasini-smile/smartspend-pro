@@ -75,7 +75,7 @@ export default function Dashboard() {
     <div className="min-h-screen bg-gradient-to-b from-slate-50 to-slate-100">
 
       {/* NAVBAR */}
-      <Navbar />
+      {/* <Navbar /> */}
 
       {/* MAIN CONTAINER */}
       <main className="max-w-6xl mx-auto px-6 py-10 space-y-10">
